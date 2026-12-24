@@ -1,0 +1,53 @@
+# ---------------------------------------------------------------
+# R session files (personal workspace, can be large, not code)
+# ---------------------------------------------------------------
+.RData
+.RDataTmp
+.Rhistory
+.Ruserdata
+.Rproj.user/
+.Renviron
+
+# R Markdown / Quarto build leftovers
+*_cache/
+*_files/
+.quarto/
+
+# ---------------------------------------------------------------
+# Data files that must stay private or are duplicates
+# ---------------------------------------------------------------
+# The case-study copy of the data (not the public Kaggle file)
+Case Dataset.xlsx
+*.xlsx
+
+# Zipped duplicate of the Kaggle CSV
+data.csv.zip
+*.zip
+
+# ---------------------------------------------------------------
+# Original 2023 case-study materials (confidential, keep offline)
+# ---------------------------------------------------------------
+Original version/
+Retail Case Study.docx
+canadian tire dsa challenge.pdf
+Hanna_Nguyen*
+
+# Personal study notes
+Portfolio_Review_Technical_Checkpoint*.docx
+
+# ---------------------------------------------------------------
+# Python / Jupyter (for the optional Python extension)
+# ---------------------------------------------------------------
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---------------------------------------------------------------
+# Operating-system clutter
+# ---------------------------------------------------------------
+.DS_Store
+__MACOSX/
+Thumbs.db
+desktop.ini
