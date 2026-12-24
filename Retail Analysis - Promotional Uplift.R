@@ -4,7 +4,7 @@ library(dplyr)
 library(tableone)
 
 # Read the data (https://www.kaggle.com/datasets/davinwijaya/customer-retention)
-df <- read_csv("marketing_promotion_campaign_uplift_modelling.csv")
+df <- read_csv("data/marketing_promotion_campaign_uplift_modelling.csv")
 ## Peep the data
 head(df)
 ## Updating column names
